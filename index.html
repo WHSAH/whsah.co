@@ -12,15 +12,27 @@
   <meta property="og:title" content="WHSAH Collective" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="WHSAH" />
-  <meta property="og:url" content="https://whsah.com" />
+  <meta property="og:url" content="https://whsah.co" />
   <meta property="og:type" content="website" />
 
 <title>WHSAH Collective</title>
 <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -31,8 +43,27 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }</style>
   <link rel="stylesheet" href="/css/index.css" />
   <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/latin-modern-sans" />
   <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="WHSAH Atom feed" />
@@ -88,6 +119,7 @@
                         <ul>
                         <li><em>French translation:</em> <a href="/posts/top-6-injection-mistakes/index-fr.html">Top 6 des erreurs d’injection</a> (Ari, transl. uriel; 2026)</li>
                         <li><em>Russian translation:</em> <a href="/posts/top-6-injection-mistakes/index-ru.html">6 основных ошибок при инъекциях</a> (Ari, transl. esmeralda; 2026)</li>
+                        <li><em>German translation:</em> <a href="/posts/top-6-injection-mistakes/index-de.html">Die Top 6 Injektions-Fehler</a> (Ari, transl. Skye; 2026)</li>
                         </ul></li>
                         <li><a href="/posts/how-do-i-inject-my-diy-hormones">How do I inject my DIY hormones?!</a> (ATM; 2025, updated 2026)</li>
                         <li><a href="/posts/a-short-explainer-on-risks-of-diy-hrt-gb">A Short Explainer on the Risks of DIY HRT - Great Britain Based Guide</a> (« »; 2025)</li>

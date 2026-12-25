@@ -17,18 +17,30 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="WHSAH" />
   <meta property="og:description" content="Top 6 des erreurs d’injection (et comment les éviter)" />
-  <meta property="og:url" content="https://whsah.com/posts/top-6-injection-mistakes/" />
+  <meta property="og:url" content="https://whsah.co/posts/top-6-injection-mistakes/" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/posts/top-6-injection-mistakes/top-6-injection-mistakes-1200x927.png" />
+  <meta property="og:image" content="https://whsah.co/posts/top-6-injection-mistakes/top-6-injection-mistakes-1200x927.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="927" />
 
 <title>Top 6 des erreurs d’injection</title>
 <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -39,12 +51,31 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }</style>
   <link rel="stylesheet" href="/css/index.css" />
   <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/latin-modern-sans" />
   <link rel="stylesheet" href="index.css" />
-  <link rel="stylesheet" href="mode-sombre.css" />
+  <link rel="stylesheet" href="dark-mode-fr.css" />
   <script type="module" src="/js/toc.js"></script>
   <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="WHSAH Atom feed" />
 </head>
@@ -136,7 +167,7 @@ Version originale anglaise disponible ici: <a href="/posts/top-6-injection-mista
                 <h2 id="désinfection-improvisée-de-fiole">Désinfection improvisée de fiole</h2>
                 <div class="row">
                 <div>
-                <p><span class="large-font">N’essaie pas de désinfecter ta fiole avec :</span></p>
+                <p><span class="large-font">N’essaie pas de désinfecter ta fiole avec : </span></p>
                 <div class="mark-host" style="align-items: right;">
                 <ul>
                 <li><span class="large-font">du gel hydroalcoolique</span></li>
@@ -216,19 +247,19 @@ Version originale anglaise disponible ici: <a href="/posts/top-6-injection-mista
                 <div class="row">
                 <p><span class="large-font center">Fais attention à bien lire les unités sur ta seringue. La dose se mesure depuis le haut du piston.</span></p>
                 <div style="--img-w: 50%">
-                <p><img src="5-anatomie-dune-seringue.png" class="anatomie-mode-sombre" alt="Illustration d&#39;une seringue Luer 1mL. Le volume total sur le corps de la seringue, les graduations et le piston sont légendés avec des flèches." /></p>
+                <p><img src="5-anatomy-of-a-syringe-fr.png" class="anatomie-mode-sombre" alt="Illustration d&#39;une seringue Luer 1mL. Le volume total sur le corps de la seringue, les graduations et le piston sont légendés avec des flèches." /></p>
                 </div>
                 </div>
                 <div class="row">
                 <div style="--img-w: 50%">
-                <p><img src="5-comment-lire-une-seringue.png" class="comment-lire-mode-sombre" style="border-radius: 7px;" alt="Vue rapprochée du corps d&#39;une seringue, remplie partiellement d&#39;huile. Le piston est entre les 12ème et 13ème graduations, indiquant que la seringue est remplie de 0.125mL d&#39;huile." /></p>
+                <p><img src="5-how-to-read-a-syringe-fr.png" class="read-syringe-swap-dark" style="border-radius: 7px;" alt="Vue rapprochée du corps d&#39;une seringue, remplie partiellement d&#39;huile. Le piston est entre les 12ème et 13ème graduations, indiquant que la seringue est remplie de 0.125mL d&#39;huile." /></p>
                 </div>
                 <p><span class="large-font center">0.1mL est une petite quantité de liquide dans la plupart des seringues. Ne te donne pas 10 fois ta dose par erreur !</span></p>
                 </div>
                 <div class="row">
                 <p><span class="large-font center">Pour les personnes qui injectent 0.1mL ou moins, les seringues à insuline existent en format 0.5 et 0.3mL et peuvent s’utiliser pour des injections sous-cutanées. C’est plus simple et plus précis d’utiliser ces petites seringues pour des petites doses.</span></p>
                 <div style="--img-w: 50%">
-                <p><img src="5-unites-insuline.png" class="unites-mode-sombre" alt="Une seringue à insuline. Une flèche montre où est inscrit le type d&#39;unité sur le corps de la seringue, ici U-100, indiquant que chaque graduation équivaut à 1mL divisé par 100 soit 0.01mL. Une autre flèche vers la graduation 20 indique que tirer le piston jusque là permet de prélèvement 20 fois 0.01mL soit 0.2mL." /></p>
+                <p><img src="5-insulin-units-fr.png" class="units-swap-dark" alt="Une seringue à insuline. Une flèche montre où est inscrit le type d&#39;unité sur le corps de la seringue, ici U-100, indiquant que chaque graduation équivaut à 1mL divisé par 100 soit 0.01mL. Une autre flèche vers la graduation 20 indique que tirer le piston jusque là permet de prélèvement 20 fois 0.01mL soit 0.2mL." /></p>
                 </div>
                 </div>
                 <div class="full">
@@ -244,7 +275,7 @@ Version originale anglaise disponible ici: <a href="/posts/top-6-injection-mista
                 <p><span class="large-font center">Les aiguilles détachables et les seringues ont toujours un espace que le piston ne peut pas entièrement vider, qu’on appelle l’<strong>espace mort</strong>.</span></p>
                 </div>
                 <div class="full">
-                <p><img src="6-diagrame-espace-mort.png" style="border-radius: 10px;;width:75.0%" alt="Illustration montrant quatre type de seringues et d&#39;aiguille. 1 : seringue standard avec aiguille standard détachable, espace mort important (typiquement 92 µL). 2 : seringue modifiée avec aiguille standard détachable, piston fin s&#39;étirant jusque dans la base de l&#39;aiguille, espace mort réduit (typiquement 59 µL). 3 : seringue standard avec aiguille à faible espace mort, la base de l&#39;aiguille est fine et s&#39;étend dans la base de la seringue, espace mort plus faible (aussi peu que 17 µL). 4 : seringue à insuline à faible espace mort avec aiguille sertie, espace mort très faible (typiquement 3 µL)" />
+                <p><img src="6-deadspace-diagram-fr.png" style="border-radius: 10px;;width:75.0%" alt="Illustration montrant quatre type de seringues et d&#39;aiguille. 1 : seringue standard avec aiguille standard détachable, espace mort important (typiquement 92 µL). 2 : seringue modifiée avec aiguille standard détachable, piston fin s&#39;étirant jusque dans la base de l&#39;aiguille, espace mort réduit (typiquement 59 µL). 3 : seringue standard avec aiguille à faible espace mort, la base de l&#39;aiguille est fine et s&#39;étend dans la base de la seringue, espace mort plus faible (aussi peu que 17 µL). 4 : seringue à insuline à faible espace mort avec aiguille sertie, espace mort très faible (typiquement 3 µL)" />
                 <span class="small-font center"><em>Attributions: <a href="https://www.exchangesupplies.org/product/low_dead_space_briefing">exchangesupplies.org Low Dead Space Injecting Equipment: A Briefing</a></em></br>(traduction française en interne)</span></p>
                 </div>
                 <div class="full">

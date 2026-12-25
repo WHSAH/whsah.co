@@ -8,19 +8,16 @@
     content: url("boba-vial-dark.svg");
   }
 
+  img.anatomy-swap-dark {
+    content: url("5-anatomy-of-a-syringe-en-dark.png");
+  }
+  
   img.read-syringe-swap-dark {
-    content: url("5-how-to-read-a-syringe-dark.png");
-  }
-
-  img.anatomy-swap-dark {
-    content: url("5-anatomy-of-a-syringe-dark.png");
-  }
-  img.anatomy-swap-dark {
-    content: url("5-anatomy-of-a-syringe-dark.png");
+    content: url("5-how-to-read-a-syringe-en-dark.png");
   }
 
   img.units-swap-dark {
-    content: url("5-insulin-units-dark.png");
+    content: url("5-insulin-units-en-dark.png");
   }
 
 }

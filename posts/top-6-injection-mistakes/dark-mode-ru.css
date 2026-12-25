@@ -8,15 +8,12 @@
     content: url("boba-vial-dark.svg");
   }
 
+  img.anatomy-swap-dark {
+    content: url("5-anatomy-of-a-syringe-ru-dark.png");
+  }
+  
   img.read-syringe-swap-dark {
     content: url("5-how-to-read-a-syringe-ru-dark.png");
-  }
-
-  img.anatomy-swap-dark {
-    content: url("5-anatomy-of-a-syringe-ru-dark.png");
-  }
-  img.anatomy-swap-dark {
-    content: url("5-anatomy-of-a-syringe-ru-dark.png");
   }
 
   img.units-swap-dark {

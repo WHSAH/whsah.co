@@ -17,18 +17,30 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="WHSAH" />
   <meta property="og:description" content="Top 6 Injection Mistakes (and how to avoid them)" />
-  <meta property="og:url" content="https://whsah.com/posts/top-6-injection-mistakes/" />
+  <meta property="og:url" content="https://whsah.co/posts/top-6-injection-mistakes/" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="/posts/top-6-injection-mistakes/top-6-injection-mistakes-1200x927.png" />
+  <meta property="og:image" content="https://whsah.co/posts/top-6-injection-mistakes/top-6-injection-mistakes-1200x927.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="927" />
 
 <title>Top 6 Injection Mistakes</title>
 <style>
-    code{white-space: pre-wrap;}
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -39,8 +51,27 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
-</style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }</style>
   <link rel="stylesheet" href="/css/index.css" />
   <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/latin-modern-sans" />
   <link rel="stylesheet" href="index.css" />
@@ -78,6 +109,8 @@
 A French translation by <a href="/about/authors.html#uriel">uriel</a> can be accessed here: <a href="/posts/top-6-injection-mistakes/index-fr.html">Top 6 des erreurs d’injection</a>.
 <br>
 A Russian translation by <a href="/about/authors.html#esmeralda">esmeralda</a> can be accessed here: <a href="/posts/top-6-injection-mistakes/index-ru.html">6 основных ошибок при инъекциях</a>.
+<br>
+A German translation by <a href="/about/authors.html#Skye">Skye</a> can be accessed here: <a href="/posts/top-6-injection-mistakes/index-de.html">Die Top 6 Injektions-Fehler</a>.
 </p></div>
                             <nav id="TOC" role="doc-toc">
             <h2>Contents</h2>
@@ -217,19 +250,19 @@ A Russian translation by <a href="/about/authors.html#esmeralda">esmeralda</a> c
                 <div class="row">
                 <p><span class="large-font center">Make sure to read the units on your syringe barrel carefully. The dose is measured from the <strong>top</strong> of the plunger.</span></p>
                 <div style="--img-w: 50%">
-                <p><img src="5-anatomy-of-a-syringe.png" class="anatomy-swap-dark" alt="Picture of a 1mL Luer syringe with an arrow pointing at the the total volume inscription at the end of the barrel, labeled &quot;Total Volume&quot;, and a second arrow pointing at the measurement markings along the barrel." /></p>
+                <p><img src="5-anatomy-of-a-syringe-en.png" class="anatomy-swap-dark" alt="Picture of a 1mL Luer syringe with an arrow pointing at the the total volume inscription at the end of the barrel, labeled &quot;Total Volume&quot;, and a second arrow pointing at the measurement markings along the barrel." /></p>
                 </div>
                 </div>
                 <div class="row">
                 <div style="--img-w: 50%">
-                <p><img src="5-how-to-read-a-syringe.png" class="read-syringe-swap-dark" style="border-radius: 7px;" alt="Close-up picture of the barrel of a syringe partially filled with oil with the plunger between the 12th and 13th small marks, indicating the barrel is filled with 0.125 mL of oil." /></p>
+                <p><img src="5-how-to-read-a-syringe-en.png" class="read-syringe-swap-dark" style="border-radius: 7px;" alt="Close-up picture of the barrel of a syringe partially filled with oil with the plunger between the 12th and 13th small marks, indicating the barrel is filled with 0.125 mL of oil." /></p>
                 </div>
                 <p><span class="large-font center">0.1mL is a small amount of liquid in most syringes. Don’t give yourself 10x as big of a dose by mistake!</span></p>
                 </div>
                 <div class="row">
                 <p><span class="large-font center">For people who inject 0.1mL or less, insulin syringes come in 0.5mL and 0.3mL sizes and can be used for subcutaneous injection. It’s easier and more accurate to use these smaller syringes for small doses.</span></p>
                 <div style="--img-w: 50%">
-                <p><img src="5-insulin-units.png" class="units-swap-dark" alt="Picture of a 0.5 mL U-100 insulin syringe, with an arrow point where to locate the inscription showing the type of units on the syringe barrel, in this case U-100, indicating that each small marking is equivalent to 1 mL / 100 = 0.01 mL, and a second arrow pointing along the barrel at the 20 unit mark, indicating that pulling the plunger down to that point equals drawing 20 x 0.01 mL = 0.2 mL." /></p>
+                <p><img src="5-insulin-units-en.png" class="units-swap-dark" alt="Picture of a 0.5 mL U-100 insulin syringe, with an arrow point where to locate the inscription showing the type of units on the syringe barrel, in this case U-100, indicating that each small marking is equivalent to 1 mL / 100 = 0.01 mL, and a second arrow pointing along the barrel at the 20 unit mark, indicating that pulling the plunger down to that point equals drawing 20 x 0.01 mL = 0.2 mL." /></p>
                 </div>
                 </div>
                 <div class="full">
@@ -245,7 +278,7 @@ A Russian translation by <a href="/about/authors.html#esmeralda">esmeralda</a> c
                 <p><span class="large-font center">Detachable needles and syringes always have some space that the plunger can’t fully push liquid out of, called <strong>deadspace</strong>.</span></p>
                 </div>
                 <div class="full">
-                <p><img src="6-deadspace-diagram.png" style="border-radius: 10px;;width:75.0%" alt="Illustration showing four types of syringe and needle hubs: (1) Standard syringe with standard detachable needle, high amount of deadspace (typically 92 uL = 0.092 mL) (2) Modified syringe with standard detachable needle, rubber plunger with narrow tip extending into the hub to push liquid out of the deadspace, reduced amount of deadspace (typically 59 uL = 0.059 mL) (3) Standard syringe with low deadspace needle, the inside of the needle hub has a narrow point  which extends into the syringe hub to fill the deadspace (deadspace as low as 17 uL = 0.017 mL) (4) Low deadspace insulin syringe with fixed needle (deadspace typically 3 uL = 0.003 mL)." />
+                <p><img src="6-deadspace-diagram-en.png" style="border-radius: 10px;;width:75.0%" alt="Illustration showing four types of syringe and needle hubs: (1) Standard syringe with standard detachable needle, high amount of deadspace (typically 92 uL = 0.092 mL) (2) Modified syringe with standard detachable needle, rubber plunger with narrow tip extending into the hub to push liquid out of the deadspace, reduced amount of deadspace (typically 59 uL = 0.059 mL) (3) Standard syringe with low deadspace needle, the inside of the needle hub has a narrow point  which extends into the syringe hub to fill the deadspace (deadspace as low as 17 uL = 0.017 mL) (4) Low deadspace insulin syringe with fixed needle (deadspace typically 3 uL = 0.003 mL)." />
                 <span class="small-font center"><em>Credits: <a href="https://www.exchangesupplies.org/product/low_dead_space_briefing">exchangesupplies.org Low Dead Space Injecting Equipment: A Briefing</a></em></span></p>
                 </div>
                 <div class="full">
